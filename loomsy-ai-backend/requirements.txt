@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pillow
+requests
+pydantic
+python-dotenv
+sqlalchemy
+passlib[bcrypt]
+pyjwt
+cloudinary
+boto3
+replicate==1.0.4
